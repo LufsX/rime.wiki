@@ -1,7 +1,10 @@
 | 皮肤名称 | 预览图 |
-| :- | :-: |
-| `ayaya` | ![ayaya](https://cdn.isteed.cc/img/rime-2022/theme-ayaya.webp) |
-| `apathy` | ![apathy](https://cdn.isteed.cc/img/rime-2022/theme-apathy.webp) |
-| `win10-ayaya` | ![win10-ayaya](https://cdn.isteed.cc/img/rime-2022/theme-win10-ayaya.webp) |
-| `macos-light` | ![macos-light](https://cdn.isteed.cc/img/rime-2022/theme-macos-light.webp) |
-| `macos-dark` | ![macos-dark](https://cdn.isteed.cc/img/rime-2022/theme-macos-dark.webp) |
+|:-|:--:|
+| `ayaya` | ![ayaya](https://cdn.isteed.cc/img/rime-2022/theme-ayaya.png) |
+| `ayaya_dark` | ![ayaya-dark](https://cdn.isteed.cc/img/rime-2022/theme-ayaya-dark.png) |
+| `reimu` | ![reimu](https://cdn.isteed.cc/img/rime-2022/theme-reimu.png) |
+| `reimu_dark` | ![reimu-dark](https://cdn.isteed.cc/img/rime-2022/theme-reimu-dark.png) |
+| `apathy` | ![apathy](https://cdn.isteed.cc/img/rime-2022/theme-apathy.png) |
+| `win10-ayaya` | ![win10-ayaya](https://cdn.isteed.cc/img/rime-2022/theme-win10-ayaya.png) |
+| `macos12-light` | ![macos12-light](https://cdn.isteed.cc/img/rime-2022/theme-macos12-light.png) |
+| `macos12-dark` | ![macos12-dark](https://cdn.isteed.cc/img/rime-2022/theme-macos12-dark.png) |
